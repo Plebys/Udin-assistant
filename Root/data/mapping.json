@@ -1,0 +1,39 @@
+{
+  "commands": [
+    {
+      "intent": "list_files",
+      "description": "Menampilkan isi folder atau directory",
+      "aliases": ["cek file", "lihat isi folder", "tampilkan file", "ls", "dir"],
+      "bash": "ls -la",
+      "powershell": "Get-ChildItem"
+    },
+    {
+      "intent": "check_ip",
+      "description": "Cek alamat IP lokal",
+      "aliases": ["ip berapa", "cek koneksi", "tampilkan ip", "ifconfig", "ipconfig"],
+      "bash": "hostname -I",
+      "powershell": "ipconfig"
+    }
+    {
+      "intent": "shutdown_system",
+      "description": "Mematikan komputer sekarang",
+      "aliases": ["matiin pc", "shutdown", "matikan laptop", "bobok dulu"],
+      "bash": "sudo shutdown now",
+      "powershell": "Stop-Computer"
+    },
+    {
+      "intent": "show_network_ports",
+      "description": "Melihat port yang lagi kebuka",
+      "aliases": ["cek port", "port mana yang jalan", "netstat", "tampilkan port"],
+      "bash": "netstat -tuln",
+      "powershell": "Get-NetTCPConnection -State Listen"
+    },
+    {
+      "intent": "cleanup_docker",
+      "description": "Hapus semua container docker yang nggak kepake",
+      "aliases": ["bersih bersih docker", "hapus container", "docker prune"],
+      "bash": "docker system prune -f",
+      "powershell": "docker system prune -f"
+    }
+  ]
+}

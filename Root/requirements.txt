@@ -1,0 +1,4 @@
+thefuzz[speedup]  # Untuk Fuzzy Matching yang kenceng
+ollama            # Bridge ke Llama lokal lo
+python-dotenv     # Buat baca file .env
+colorama          # Biar tampilan log di terminal berwarna

@@ -1,0 +1,14 @@
+udin-assistant/
+├── main.py              # Titik masuk utama (Entry Point)
+├── requirements.txt     # List library (thefuzz, ollama, dll)
+├── .env                 # Simpan API key atau config rahasia (opsional)
+├── core/                # Otak dari asisten
+│   ├── __init__.py
+│   ├── brain.py         # Integrasi Llama/LLM & Logic Intent
+│   ├── search.py        # Logika Fuzzy Matching
+│   └── executor.py      # Bagian yang jalanin perintah (Subprocess)
+├── data/                # Tempat nyimpen data
+│   └── mapping.json     # Daftar aplikasi (pindah dari dictionary ke JSON)
+└── utils/               # Fungsi pembantu (helper)
+    ├── __init__.py
+    └── logger.py        # Buat nyatet log aktivitas
